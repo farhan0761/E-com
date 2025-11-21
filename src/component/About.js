@@ -198,7 +198,7 @@ function handlenav(pn){
 
 We carefully select every product to ensure the perfect balance of durability, performance, and value. Whether you're searching for deep bass headphones, long-lasting earbuds, stylish watches, or portable speakers for your next trip, we’ve got something for every lifestyle.
 
-Customer satisfaction is at the heart of our business. From smooth ordering to fast delivery and dedicated support, we ensure your shopping experience is as seamless as possible. Thank you for choosing us — we’re here to help you enjoy technology in a smarter way.
+Customer satisfaction  at the heart of our business. From smooth ordering to fast delivery and dedicated support, we ensure your shopping experience is as seamless as possible. Thank you for choosing us — we’re here to help you enjoy technology in a smarter way.
           </p>
         </div>
 
